@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "app_id": "freshman-request-mocking",
+  "source_sha": "d9456fde50e7d5b636f0fd8b6e65090de088a530",
+  "build_run_id": "49996711030",
+  "image": "ghcr.io/dailiduzhou/freshman-request-mocking@sha256:14b4f8a17b0811501ad92de4704a98d61f4f90528ac51d14b1c5b8fd3a335806",
+  "config_revision": "prod-cfg-v1",
+  "migration_mode": "none",
+  "migration_target_version": 0,
+  "migrations_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
