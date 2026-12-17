@@ -1,0 +1,17 @@
+{
+  "allowed_config_revisions": [
+    "prod-cfg-v1"
+  ],
+  "app_id": "freshman-request-mocking",
+  "app_profile": "web-stateless",
+  "app_repo_id": "1414921495",
+  "approval_mode": "solo",
+  "environment": "production",
+  "image_registry_prefixes": [
+    "ghcr.io/dailiduzhou/"
+  ],
+  "ops_repo_id": "1500263572",
+  "ops_scripts_sha256": {},
+  "release_workflow_id": "0",
+  "schema_version": 1
+}
